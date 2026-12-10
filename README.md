@@ -8,7 +8,7 @@ Systems Programming Group Project: C and x86-64 assembly implementations of the 
 |---|---|
 | _Name 1_ | _e.g., C implementation (`src/main.c`)_ |
 | _Name 2_ | _e.g., Assembly implementation (`src/main.s`)_ |
-| _Name 3_ | _e.g., Testing and comparison of C vs. assembly output_ |
+| Waldine | _e.g., Testing and comparison of C vs. assembly output_ |
 | _Name 4_ | _e.g., Report, bit diagram, and demo recording_ |
 
 _Replace the placeholders above with your group's actual names and roles._
